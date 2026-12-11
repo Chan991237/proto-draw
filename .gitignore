@@ -1,0 +1,13 @@
+node_modules/
+scripts/webtool/.build/
+.output/
+.nitro/
+.tanstack/
+dist/
+.env*
+!.env.example
+*.log
+.DS_Store
+playwright-report/
+test-results/
+.workbuddy
